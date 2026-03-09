@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Meet Your Match With Stunie ❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700;800&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<style>
+:root{--r:#C8001E;--rd:#8B0013;--rb:#FF0028;--g:#D4AF37;--gl:#F0D060;--gd:#A88A1A;--b:#080808;--b2:#101010;--b3:#181818;--b4:#202020;--b5:#2A2A2A;--w:#FFFFFF;--ow:#F5F0EB;--gr:#777;--lgr:#BBB;--dgr:#444;--font-h:'Cormorant Garamond',serif;--font-b:'DM Sans',sans-serif;--rad:10px;--shadow:0 8px 40px rgba(0,0,0,0.6);--red-glow:0 0 30px rgba(200,0,30,0.25);}
+*{margin:0;padding:0;box-sizing:border-box;}html{scroll-behavior:smooth;}body{background:var(--b);color:var(--w);font-family:var(--font-b);overflow-x:hidden;min-height:100vh;}
+::-webkit-scrollbar{width:5px;}::-webkit-scrollbar-track{background:var(--b2);}::-webkit-scrollbar-thumb{background:var(--r);border-radius:3px;}a{text-decoration:none;color:inherit;}input,select,textarea,button{font-family:var(--font-b);}
+.container{max-width:1120px;margin:0 auto;padding:0 20px;}.tag{display:inline-block;font-size:.6rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--r);margin-bottom:10px;}.sec-title{font-family:var(--font-h);font-size:clamp(1.8rem,4vw,2.8rem);font-weight:800;line-height:1.1;margin-bottom:10px;}.sec-title span{color:var(--g);}.sec-sub{color:var(--gr);font-size:.88rem;line-height:1.8;max-width:500px;margin:0 auto;}.sec-head{text-align:center;margin-bottom:48px;}.divider{height:1px;background:linear-gradient(90deg,transparent,rgba(200,0,30,.25),transparent);margin:0;}
+#nav{position:fixed;top:0;left:0;right:0;z-index:900;background:rgba(8,8,8,.96);backdrop-filter:blur(16px);border-bottom:1px solid rgba(200,0,30,.2);}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:62px;padding:0 24px;max-width:1200px;margin:0 auto;}.nav-logo{font-family:var(--font-h);font-size:1.05rem;font-weight:800;color:var(--g);line-height:1.2;}.nav-logo small{display:block;font-size:.52rem;color:var(--r);letter-spacing:3px;font-family:var(--font-b);font-weight:700;text-transform:uppercase;}.nav-links{display:flex;align-items:center;gap:4px;flex-wrap:wrap;justify-content:flex-end;}.nav-links a,.nav-links button{color:var(--lgr);font-size:.68rem;font-weight:600;letter-spacing:.8px;text-transform:uppercase;padding:6px 10px;border-radius:5px;border:none;background:none;cursor:pointer;transition:.25s;}.nav-links a:hover,.nav-links button:hover{color:var(--g);}.nav-admin{background:var(--r)!important;color:var(--w)!important;border-radius:5px!important;}.nav-admin:hover{background:var(--rd)!important;color:var(--w)!important;}.nav-toggle{display:none;background:none;border:none;color:var(--w);font-size:1.3rem;cursor:pointer;padding:4px 8px;}
+@media(max-width:700px){.nav-links{display:none;position:absolute;top:62px;left:0;right:0;background:var(--b2);flex-direction:column;padding:12px;border-bottom:1px solid rgba(200,0,30,.2);gap:2px;}.nav-links.open{display:flex;}.nav-toggle{display:block;}}
+#hero{min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden;padding-top:62px;}.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 70% 60% at 65% 45%,rgba(200,0,30,.13) 0%,transparent 65%),radial-gradient(ellipse 50% 40% at 20% 80%,rgba(212,175,55,.07) 0%,transparent 55%),var(--b);}.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(200,0,30,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(200,0,30,.04) 1px,transparent 1px);background-size:48px 48px;opacity:.6;}.hero-inner{position:relative;z-index:2;padding:80px 24px 60px;max-width:700px;margin:0 auto;text-align:center;}.hero-pill{display:inline-flex;align-items:center;gap:8px;background:rgba(200,0,30,.12);border:1px solid rgba(200,0,30,.3);color:var(--g);font-size:.62rem;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;padding:7px 18px;border-radius:50px;margin-bottom:28px;animation:fadeUp .7s ease both;}.hero-h1{font-family:var(--font-h);font-size:clamp(2.6rem,8vw,5.2rem);font-weight:800;line-height:1.05;margin-bottom:18px;animation:fadeUp .7s .1s ease both;}.hero-h1 em{font-style:normal;color:var(--r);}.hero-h1 strong{color:var(--g);}.hero-p{font-size:.92rem;color:var(--gr);line-height:1.85;margin-bottom:36px;animation:fadeUp .7s .18s ease both;}.hero-cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;animation:fadeUp .7s .26s ease both;}.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:var(--rad);font-weight:700;font-size:.8rem;letter-spacing:.8px;text-transform:uppercase;border:none;cursor:pointer;transition:.3s;}.btn-red{background:linear-gradient(135deg,var(--r),var(--rd));color:var(--w);box-shadow:0 4px 20px rgba(200,0,30,.35);}.btn-red:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(200,0,30,.55);}.btn-gold{background:linear-gradient(135deg,var(--g),var(--gd));color:var(--b);}.btn-gold:hover{transform:translateY(-2px);box-shadow:0 6px 25px rgba(212,175,55,.45);}.btn-ghost{background:transparent;color:var(--w);border:1px solid rgba(255,255,255,.2);}.btn-ghost:hover{border-color:var(--g);color:var(--g);}.btn-green{background:#25D366;color:var(--w);}.btn-green:hover{background:#1aab54;transform:translateY(-2px);}
+.hero-stats{display:flex;gap:0;margin-top:56px;justify-content:center;animation:fadeUp .7s .34s ease both;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07);border-radius:var(--rad);overflow:hidden;}.hstat{flex:1;padding:18px 12px;text-align:center;border-right:1px solid rgba(255,255,255,.07);}.hstat:last-child{border-right:none;}.hstat-n{font-family:var(--font-h);font-size:1.9rem;font-weight:800;color:var(--r);}.hstat-l{font-size:.62rem;color:var(--gr);letter-spacing:1.5px;text-transform:uppercase;margin-top:2px;}
+#ticker{background:var(--r);padding:10px 0;overflow:hidden;white-space:nowrap;}.ticker-inner{display:inline-flex;animation:ticker 28s linear infinite;}.ticker-item{font-size:.72rem;font-weight:700;letter-spacing:1px;padding:0 32px;color:var(--w);}.ticker-dot{color:var(--gl);margin:0 4px;}@keyframes ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+#announcements{padding:72px 0;background:var(--b2);}.announce-list{display:grid;gap:14px;max-width:860px;margin:0 auto;}.announce-card{background:var(--b3);border:1px solid rgba(200,0,30,.15);border-left:3px solid var(--r);border-radius:var(--rad);padding:18px 22px;display:flex;gap:16px;align-items:flex-start;transition:.3s;}.announce-card:hover{border-color:rgba(200,0,30,.4);transform:translateX(5px);}.ann-icon{font-size:1.5rem;flex-shrink:0;margin-top:2px;}.ann-date{font-size:.6rem;color:var(--r);font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-bottom:5px;}.ann-title{font-weight:700;color:var(--w);font-size:.9rem;margin-bottom:4px;}.ann-body{font-size:.8rem;color:var(--lgr);line-height:1.7;}
+.search-bar{max-width:860px;margin:0 auto 36px;display:flex;gap:10px;flex-wrap:wrap;}.search-input{flex:1;min-width:200px;background:var(--b3);border:1px solid rgba(255,255,255,.09);color:var(--w);padding:11px 16px;border-radius:var(--rad);font-size:.85rem;transition:.3s;}.search-input:focus{outline:none;border-color:var(--r);}.search-select{background:var(--b3);border:1px solid rgba(255,255,255,.09);color:var(--lgr);padding:11px 14px;border-radius:var(--rad);font-size:.82rem;cursor:pointer;}.search-select:focus{outline:none;border-color:var(--r);}.search-select option{background:var(--b3);}.search-btn{background:var(--r);color:var(--w);border:none;padding:11px 20px;border-radius:var(--rad);font-weight:700;font-size:.78rem;letter-spacing:1px;cursor:pointer;transition:.3s;text-transform:uppercase;}.search-btn:hover{background:var(--rb);}
+#ladies{padding:72px 0;background:var(--b);}#linkup{padding:72px 0;background:var(--b2);}
+.profiles-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:22px;}.profile-card{background:var(--b3);border:1px solid rgba(255,255,255,.06);border-radius:14px;overflow:hidden;transition:.4s;position:relative;}.profile-card:hover{transform:translateY(-6px);border-color:rgba(200,0,30,.4);box-shadow:var(--red-glow);}.card-img{position:relative;height:255px;background:var(--b4);overflow:hidden;}.card-img img{width:100%;height:100%;object-fit:cover;transition:.5s;}.profile-card:hover .card-img img{transform:scale(1.06);}.card-img-ph{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:var(--dgr);}.card-img-ph .ic{font-size:2.8rem;}.card-badge{position:absolute;top:11px;right:11px;font-size:.58rem;font-weight:700;letter-spacing:1px;padding:4px 10px;border-radius:20px;text-transform:uppercase;}.badge-red{background:var(--r);color:var(--w);}.badge-gold{background:var(--g);color:var(--b);}.card-body{padding:16px;}.card-name{font-family:var(--font-h);font-size:1.1rem;font-weight:700;color:var(--w);margin-bottom:3px;}.card-meta{font-size:.72rem;color:var(--r);font-weight:600;margin-bottom:10px;}.card-grid{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-bottom:12px;}.cg-item{font-size:.7rem;color:var(--gr);}.cg-item b{color:var(--lgr);}.card-about{font-size:.75rem;color:var(--gr);line-height:1.65;margin-bottom:12px;padding-top:10px;border-top:1px solid rgba(255,255,255,.05);}.card-btn{width:100%;display:block;text-align:center;background:linear-gradient(135deg,var(--r),var(--rd));color:var(--w);border:none;padding:11px;border-radius:7px;font-weight:700;font-size:.77rem;letter-spacing:.8px;text-transform:uppercase;cursor:pointer;transition:.3s;}.card-btn:hover{background:linear-gradient(135deg,var(--rb),var(--r));box-shadow:0 4px 18px rgba(200,0,30,.45);}.card-btn-gold{background:linear-gradient(135deg,var(--g),var(--gd));color:var(--b);}.card-btn-gold:hover{box-shadow:0 4px 18px rgba(212,175,55,.4);}.empty-grid{grid-column:1/-1;text-align:center;padding:60px 20px;}.empty-grid .ei{font-size:3rem;margin-bottom:14px;}.empty-grid p{color:var(--gr);font-size:.88rem;line-height:1.7;margin-bottom:18px;}
+#submit{padding:72px 0;background:var(--b);}.form-box{max-width:700px;margin:0 auto;background:var(--b3);border:1px solid rgba(200,0,30,.18);border-radius:16px;padding:40px 36px;}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px;}.fg{display:flex;flex-direction:column;gap:5px;}.fg.full{grid-column:1/-1;}.fl{font-size:.68rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--g);}.fi,.fs,.ft{background:var(--b4);border:1px solid rgba(255,255,255,.08);color:var(--w);padding:11px 14px;border-radius:7px;font-size:.84rem;transition:.3s;width:100%;}.fi:focus,.fs:focus,.ft:focus{outline:none;border-color:var(--r);}.fs option{background:var(--b4);}.ft{resize:vertical;min-height:78px;}.form-submit{width:100%;background:linear-gradient(135deg,var(--r),var(--rd));color:var(--w);border:none;padding:14px;border-radius:8px;font-weight:700;font-size:.88rem;letter-spacing:1.5px;text-transform:uppercase;cursor:pointer;margin-top:6px;transition:.3s;}.form-submit:hover{box-shadow:0 6px 25px rgba(200,0,30,.5);transform:translateY(-1px);}.form-note{text-align:center;font-size:.73rem;color:var(--gr);margin-top:12px;line-height:1.65;}.form-note span{color:var(--r);}
+#books{padding:72px 0;background:var(--b2);}.books-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:20px;}.book-card{background:var(--b3);border:1px solid rgba(255,255,255,.06);border-radius:12px;overflow:hidden;transition:.4s;}.book-card:hover{transform:translateY(-5px);border-color:var(--g);box-shadow:0 12px 35px rgba(212,175,55,.12);}.book-img{height:195px;background:var(--b4);overflow:hidden;display:flex;align-items:center;justify-content:center;}.book-img img{width:100%;height:100%;object-fit:cover;}.book-img-ph{display:flex;flex-direction:column;align-items:center;gap:8px;color:var(--dgr);}.book-body{padding:15px;}.book-title{font-family:var(--font-h);font-size:.98rem;font-weight:700;color:var(--w);margin-bottom:4px;line-height:1.3;}.book-author{font-size:.7rem;color:var(--gr);margin-bottom:8px;}.book-price{font-size:1rem;font-weight:700;color:var(--g);margin-bottom:10px;}.book-desc{font-size:.73rem;color:var(--gr);line-height:1.6;margin-bottom:10px;}.book-btn{width:100%;display:block;text-align:center;background:transparent;border:1px solid var(--g);color:var(--g);padding:9px;border-radius:6px;font-weight:700;font-size:.72rem;letter-spacing:.8px;text-transform:uppercase;cursor:pointer;transition:.3s;}.book-btn:hover{background:var(--g);color:var(--b);}
+#testimonials{padding:72px 0;background:var(--b);}.testi-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(275px,1fr));gap:18px;}.testi-card{background:var(--b3);border:1px solid rgba(255,255,255,.06);border-radius:12px;padding:24px;transition:.3s;}.testi-card:hover{border-color:rgba(200,0,30,.25);}.tq{font-family:var(--font-h);font-size:2.8rem;color:var(--r);line-height:1;margin-bottom:8px;}.testi-stars{color:var(--g);font-size:.8rem;margin-bottom:8px;}.testi-text{font-size:.83rem;color:var(--lgr);line-height:1.8;font-style:italic;margin-bottom:14px;}.testi-name{font-weight:700;font-size:.84rem;color:var(--w);}.testi-meta{font-size:.7rem;color:var(--r);margin-top:2px;}
+#vip{padding:72px 0;background:linear-gradient(180deg,var(--b2) 0%,rgba(200,0,30,.05) 50%,var(--b2) 100%);border-top:1px solid rgba(200,0,30,.12);border-bottom:1px solid rgba(200,0,30,.12);}.vip-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:22px;}.vip-card{background:var(--b3);border:1px solid rgba(255,255,255,.07);border-radius:14px;padding:28px 22px;text-align:center;transition:.3s;position:relative;overflow:hidden;}.vip-card.hot{border-color:var(--g);box-shadow:0 0 30px rgba(212,175,55,.12);}.vip-card.hot::after{content:'POPULAR';position:absolute;top:16px;right:-18px;background:var(--g);color:var(--b);font-size:.5rem;font-weight:800;letter-spacing:2px;padding:4px 28px;transform:rotate(35deg);}.vip-ic{font-size:2.3rem;margin-bottom:12px;}.vip-tier{font-size:.6rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--gr);margin-bottom:7px;}.vip-price{font-family:var(--font-h);font-size:2rem;font-weight:800;color:var(--g);}.vip-period{font-size:.7rem;color:var(--gr);margin-bottom:18px;}.vip-features{list-style:none;text-align:left;margin-bottom:22px;}.vip-features li{font-size:.78rem;color:var(--lgr);padding:6px 0;border-bottom:1px solid rgba(255,255,255,.04);display:flex;gap:8px;}.vip-features li::before{content:'✓';color:var(--g);font-weight:700;flex-shrink:0;}.vip-btn{width:100%;display:block;text-align:center;background:linear-gradient(135deg,var(--r),var(--rd));color:var(--w);border:none;padding:12px;border-radius:7px;font-weight:700;font-size:.78rem;letter-spacing:.8px;text-transform:uppercase;cursor:pointer;transition:.3s;}.vip-btn:hover{transform:translateY(-2px);box-shadow:0 6px 22px rgba(200,0,30,.45);}.vip-card.hot .vip-btn{background:linear-gradient(135deg,var(--g),var(--gd));color:var(--b);}.vip-card.hot .vip-btn:hover{box-shadow:0 6px 22px rgba(212,175,55,.45);}
+#wagroup{padding:72px 0;background:var(--b);}.wagroup-box{max-width:680px;margin:0 auto;background:var(--b3);border:1px solid rgba(37,211,102,.2);border-radius:16px;padding:40px;text-align:center;}.wagroup-icon{font-size:3.5rem;margin-bottom:18px;}.wagroup-box h3{font-family:var(--font-h);font-size:1.6rem;font-weight:800;color:var(--w);margin-bottom:10px;}.wagroup-box p{color:var(--gr);font-size:.87rem;line-height:1.8;margin-bottom:24px;}.wagroup-link{background:var(--b4);border:1px solid rgba(37,211,102,.25);border-radius:8px;padding:14px 18px;display:flex;align-items:center;gap:12px;margin-bottom:18px;flex-wrap:wrap;}.wagroup-url{flex:1;font-size:.78rem;color:#25D366;word-break:break-all;font-family:monospace;text-align:left;}.copy-btn{background:#25D366;color:var(--w);border:none;padding:8px 16px;border-radius:6px;font-size:.72rem;font-weight:700;cursor:pointer;white-space:nowrap;transition:.3s;letter-spacing:.8px;}.copy-btn:hover{background:#1aab54;}.wagroup-perks{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px;}.wp-item{background:var(--b4);border-radius:8px;padding:14px 10px;text-align:center;}.wp-ic{font-size:1.4rem;margin-bottom:5px;}.wp-txt{font-size:.7rem;color:var(--gr);line-height:1.5;}.wp-txt b{display:block;color:var(--w);margin-bottom:2px;}
+#referral{padding:72px 0;background:var(--b2);}.ref-box{max-width:680px;margin:0 auto;background:var(--b3);border:1px solid rgba(212,175,55,.2);border-radius:16px;padding:36px;text-align:center;}.ref-link-row{background:var(--b4);border:1px solid rgba(255,255,255,.08);border-radius:8px;padding:13px 16px;display:flex;align-items:center;gap:10px;margin:20px 0;flex-wrap:wrap;}.ref-url{flex:1;font-size:.77rem;color:var(--g);word-break:break-all;font-family:monospace;text-align:left;}.ref-share{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px;}.ref-perks{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px;}.rp-item{background:var(--b4);border-radius:8px;padding:13px 8px;text-align:center;}.rp-ic{font-size:1.3rem;margin-bottom:5px;}.rp-txt{font-size:.69rem;color:var(--gr);line-height:1.5;}.rp-txt b{display:block;color:var(--w);margin-bottom:2px;}
+#about{padding:72px 0;background:var(--b);}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:860px;margin:0 auto;}.about-card{background:var(--b3);border:1px solid rgba(255,255,255,.06);border-radius:12px;padding:26px;}.about-card h3{font-family:var(--font-h);font-size:1.1rem;color:var(--g);margin-bottom:12px;}.about-card p{font-size:.83rem;color:var(--gr);line-height:1.85;}.contact-list{display:flex;flex-direction:column;gap:11px;margin-top:10px;}.cl-item{display:flex;align-items:center;gap:10px;font-size:.8rem;color:var(--lgr);}.cl-item a{color:var(--g);}.cl-item a:hover{text-decoration:underline;}
+footer{background:var(--b2);border-top:1px solid rgba(200,0,30,.15);padding:28px 20px;text-align:center;}.f-logo{font-family:var(--font-h);font-size:1.15rem;font-weight:800;color:var(--g);margin-bottom:6px;}.f-sub{font-size:.68rem;color:var(--gr);letter-spacing:1px;margin-bottom:14px;}.f-links{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-bottom:14px;}.f-links a{font-size:.68rem;color:var(--gr);transition:.2s;}.f-links a:hover{color:var(--g);}.f-copy{font-size:.62rem;color:rgba(255,255,255,.15);}
+.wa-float{position:fixed;bottom:22px;right:22px;z-index:800;display:flex;flex-direction:column;align-items:flex-end;gap:9px;}.wa-float-lbl{background:var(--b2);border:1px solid rgba(255,255,255,.1);font-size:.66rem;font-weight:600;padding:5px 12px;border-radius:20px;white-space:nowrap;}.wa-float-btn{width:52px;height:52px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;font-size:1.4rem;box-shadow:0 4px 20px rgba(37,211,102,.4);transition:.3s;border:none;cursor:pointer;}
+#login-ov{display:none;position:fixed;inset:0;background:rgba(0,0,0,.93);z-index:2000;align-items:center;justify-content:center;}#login-ov.on{display:flex;}.login-box{background:var(--b2);border:1px solid rgba(200,0,30,.3);border-radius:16px;padding:40px 36px;width:100%;max-width:370px;text-align:center;margin:0 14px;}.login-logo{font-family:var(--font-h);font-size:1.25rem;font-weight:800;color:var(--g);margin-bottom:4px;}.login-sub{font-size:.68rem;color:var(--gr);letter-spacing:1px;margin-bottom:26px;}.login-title{font-size:.95rem;font-weight:700;margin-bottom:18px;}.login-fields{display:flex;flex-direction:column;gap:10px;margin-bottom:14px;}.lf-input{background:var(--b3);border:1px solid rgba(255,255,255,.09);color:var(--w);padding:12px 16px;border-radius:7px;font-size:.87rem;width:100%;transition:.3s;}.lf-input:focus{outline:none;border-color:var(--r);}.login-btn{width:100%;background:linear-gradient(135deg,var(--r),var(--rd));color:var(--w);border:none;padding:13px;border-radius:7px;font-weight:700;font-size:.85rem;letter-spacing:1.5px;text-transform:uppercase;cursor:pointer;transition:.3s;}.login-btn:hover{box-shadow:0 4px 20px rgba(200,0,30,.5);}.login-err{color:var(--r);font-size:.75rem;margin-top:8px;display:none;}.login-cancel{background:none;border:none;color:var(--gr);font-size:.75rem;cursor:pointer;margin-top:12px;display:block;width:100%;transition:.2s;}.login-cancel:hover{color:var(--w);}
+#admin-ov{display:none;position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:1900;overflow-y:auto;padding:16px;}#admin-ov.on{display:block;}.admin-panel{max-width:960px;margin:0 auto;background:var(--b2);border:1px solid rgba(200,0,30,.25);border-radius:16px;overflow:hidden;}.admin-hdr{background:linear-gradient(135deg,var(--rd),var(--b3));padding:22px 28px;display:flex;justify-content:space-between;align-items:center;}.admin-hdr h2{font-family:var(--font-h);font-size:1.35rem;color:var(--w);}.close-admin{background:rgba(255,255,255,.1);border:none;color:var(--w);width:32px;height:32px;border-radius:50%;font-size:1rem;cursor:pointer;transition:.2s;}.close-admin:hover{background:var(--r);}.admin-tabs{display:flex;background:var(--b3);border-bottom:1px solid rgba(255,255,255,.05);overflow-x:auto;}.atab{padding:12px 18px;font-size:.68rem;font-weight:700;letter-spacing:.8px;text-transform:uppercase;color:var(--gr);cursor:pointer;border:none;background:none;white-space:nowrap;transition:.25s;border-bottom:2px solid transparent;}.atab.on{color:var(--g);border-bottom-color:var(--g);}.admin-body{padding:26px 28px;}.asec{display:none;}.asec.on{display:block;}.af-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px;}.afg{display:flex;flex-direction:column;gap:5px;}.afg.full{grid-column:1/-1;}.afl{font-size:.65rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--g);}.afi,.afs,.aft{background:var(--b4);border:1px solid rgba(255,255,255,.08);color:var(--w);padding:10px 13px;border-radius:6px;font-size:.82rem;transition:.25s;width:100%;}.afi:focus,.afs:focus,.aft:focus{outline:none;border-color:var(--r);}.afs option{background:var(--b4);}.aft{resize:vertical;min-height:76px;}.pua{background:var(--b4);border:2px dashed rgba(255,255,255,.12);border-radius:8px;padding:20px;text-align:center;cursor:pointer;transition:.3s;position:relative;}.pua:hover{border-color:var(--r);}.pua input[type=file]{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%;}.pua .puic{font-size:1.8rem;margin-bottom:6px;}.pua p{font-size:.72rem;color:var(--gr);}.photo-prev{width:80px;height:80px;border-radius:8px;object-fit:cover;display:none;margin:8px auto 0;}.asub{background:linear-gradient(135deg,var(--r),var(--rd));color:var(--w);border:none;padding:11px 24px;border-radius:7px;font-weight:700;font-size:.78rem;letter-spacing:1px;text-transform:uppercase;cursor:pointer;margin-top:6px;transition:.3s;}.asub:hover{box-shadow:0 4px 18px rgba(200,0,30,.5);}.asub-g{background:linear-gradient(135deg,var(--g),var(--gd));color:var(--b);}.asub-g:hover{box-shadow:0 4px 18px rgba(212,175,55,.4);}.asucc{background:rgba(0,200,100,.1);border:1px solid rgba(0,200,100,.25);color:#00c864;padding:10px 14px;border-radius:6px;font-size:.8rem;margin-top:10px;display:none;}.asucc.on{display:block;}.alist{margin-top:22px;}.alist-t{font-size:.68rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--gr);margin-bottom:12px;}.aitem{background:var(--b3);border:1px solid rgba(255,255,255,.06);border-radius:7px;padding:12px 14px;display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:7px;}.aitem-info{flex:1;}.aitem-name{font-weight:600;font-size:.85rem;color:var(--w);}.aitem-meta{font-size:.68rem;color:var(--gr);margin-top:2px;}.adel{background:rgba(200,0,30,.15);border:1px solid rgba(200,0,30,.25);color:var(--r);padding:5px 11px;border-radius:4px;font-size:.68rem;font-weight:700;cursor:pointer;transition:.2s;}.adel:hover{background:var(--r);color:var(--w);}.wab{background:var(--b4);border:1px solid rgba(255,255,255,.08);border-radius:8px;padding:18px;}.wab h4{font-size:.8rem;font-weight:700;color:var(--g);margin-bottom:12px;}.aerr{color:var(--r);font-size:.75rem;margin-top:8px;display:none;}
+#toast{position:fixed;bottom:80px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--b3);border:1px solid rgba(212,175,55,.3);color:var(--w);padding:11px 22px;border-radius:30px;font-size:.8rem;font-weight:600;z-index:9999;opacity:0;transition:.3s;pointer-events:none;}#toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+@keyframes fadeUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}.fia{opacity:0;transform:translateY(18px);transition:opacity .55s ease,transform .55s ease;}.fia.vis{opacity:1;transform:translateY(0);}
+@media(max-width:640px){.form-grid,.af-grid{grid-template-columns:1fr;}.about-grid{grid-template-columns:1fr;}.wagroup-perks,.ref-perks{grid-template-columns:1fr;}.admin-body{padding:18px 14px;}.hero-stats{flex-direction:column;}.hstat{border-right:none;border-bottom:1px solid rgba(255,255,255,.07);}.hstat:last-child{border-bottom:none;}}
+</style>
+</head>
+<body>
+<div id="toast"></div>
+<div class="wa-float">
+  <span class="wa-float-lbl">Chat with Stunie 💬</span>
+  <a href="https://wa.me/2349152762564" target="_blank" class="wa-float-btn">💬</a>
+</div>
+
+<!-- LOGIN -->
+<div id="login-ov">
+  <div class="login-box">
+    <div class="login-logo">MEET YOUR MATCH</div>
+    <div class="login-sub">WITH STUNIE — ADMIN PORTAL</div>
+    <div class="login-title">🔐 Secure Admin Login</div>
+    <div class="login-fields">
+      <input type="text" id="lf-user" class="lf-input" placeholder="Username" autocomplete="off" onkeydown="if(event.key==='Enter')doLogin()"/>
+      <input type="password" id="lf-pass" class="lf-input" placeholder="Password" onkeydown="if(event.key==='Enter')doLogin()"/>
+    </div>
+    <button class="login-btn" onclick="doLogin()">ENTER ADMIN PANEL</button>
+    <div class="login-err" id="login-err"></div>
+    <button class="login-cancel" onclick="closeLogin()">✕ Cancel</button>
+  </div>
+</div>
+
+<!-- ADMIN -->
+<div id="admin-ov">
+  <div class="admin-panel">
+    <div class="admin-hdr"><h2>⚙️ Admin Control Panel</h2><button class="close-admin" onclick="closeAdmin()">✕</button></div>
+    <div class="admin-tabs">
+      <button class="atab on" onclick="stab('at-l',this)">👩 Ladies</button>
+      <button class="atab" onclick="stab('at-lu',this)">💛 Link-Up</button>
+      <button class="atab" onclick="stab('at-b',this)">📚 Books</button>
+      <button class="atab" onclick="stab('at-t',this)">⭐ Testis</button>
+      <button class="atab" onclick="stab('at-a',this)">📢 Announce</button>
+      <button class="atab" onclick="stab('at-v',this)">👑 VIP</button>
+      <button class="atab" onclick="stab('at-wg',this)">💬 WA Group</button>
+      <button class="atab" onclick="stab('at-s',this)">⚙️ Settings</button>
+    </div>
+    <div class="admin-body">
+      <!-- LADIES TAB -->
+      <div id="at-l" class="asec on">
+        <div class="af-grid">
+          <div class="afg full"><div class="afl">Full Name</div><input class="afi" id="al-name" placeholder="Full name"/></div>
+          <div class="afg"><div class="afl">Age</div><input class="afi" id="al-age" placeholder="e.g. 24"/></div>
+          <div class="afg"><div class="afl">State of Origin</div><input class="afi" id="al-state" placeholder="e.g. Lagos"/></div>
+          <div class="afg"><div class="afl">Current Location</div><input class="afi" id="al-loc" placeholder="e.g. Abuja"/></div>
+          <div class="afg"><div class="afl">Department</div><input class="afi" id="al-dept" placeholder="e.g. Medicine"/></div>
+          <div class="afg"><div class="afl">Level</div><input class="afi" id="al-lev" placeholder="e.g. 300L"/></div>
+          <div class="afg"><div class="afl">University</div><input class="afi" id="al-uni" placeholder="University"/></div>
+          <div class="afg"><div class="afl">Occupation</div><input class="afi" id="al-occ" placeholder="e.g. Nurse"/></div>
+          <div class="afg"><div class="afl">Religion</div><select class="afs" id="al-rel"><option value="">Select</option><option>Christianity</option><option>Islam</option><option>Others</option></select></div>
+          <div class="afg"><div class="afl">Complexion</div><select class="afs" id="al-comp"><option value="">Select</option><option>Fair</option><option>Light</option><option>Brown</option><option>Dark</option><option>Ebony</option></select></div>
+          <div class="afg"><div class="afl">Genotype</div><select class="afs" id="al-geno"><option value="">Select</option><option>AA</option><option>AS</option><option>SS</option><option>AC</option></select></div>
+          <div class="afg"><div class="afl">Status</div><select class="afs" id="al-stat"><option value="">Select</option><option>Single</option><option>Divorced</option><option>Widow</option></select></div>
+          <div class="afg full"><div class="afl">Type of Partner Wanted</div><input class="afi" id="al-want" placeholder="e.g. God-fearing man..."/></div>
+          <div class="afg full"><div class="afl">About Her</div><textarea class="aft" id="al-about" placeholder="Brief description..."></textarea></div>
+          <div class="afg full"><div class="afl">📷 Photo (Upload from device)</div>
+            <div class="pua"><input type="file" accept="image/*" onchange="handlePhoto(this,'al-prev','al-pd')"/><div class="puic">📷</div><p>Click or drag to upload photo</p><img class="photo-prev" id="al-prev"/></div>
+          </div>
+        </div>
+        <button class="asub" onclick="addLady()">➕ ADD PROFILE</button>
+        <div class="asucc" id="al-ok">✅ Profile added!</div>
+        <div class="alist"><div class="alist-t">Profiles (<span id="al-cnt">0</span>)</div><div id="al-list"></div></div>
+      </div>
+      <!-- LINKUP TAB -->
+      <div id="at-lu" class="asec">
+        <div class="af-grid">
+          <div class="afg full"><div class="afl">Full Name</div><input class="afi" id="alu-name" placeholder="Full name"/></div>
+          <div class="afg"><div class="afl">Age</div><input class="afi" id="alu-age" placeholder="e.g. 28"/></div>
+          <div class="afg"><div class="afl">Gender</div><select class="afs" id="alu-gen"><option value="">Select</option><option>Male</option><option>Female</option></select></div>
+          <div class="afg"><div class="afl">State of Origin</div><input class="afi" id="alu-state" placeholder="e.g. Kano"/></div>
+          <div class="afg"><div class="afl">Current Location</div><input class="afi" id="alu-loc" placeholder="e.g. Lagos"/></div>
+          <div class="afg"><div class="afl">Department</div><input class="afi" id="alu-dept" placeholder="e.g. Engineering"/></div>
+          <div class="afg"><div class="afl">Level</div><input class="afi" id="alu-lev" placeholder="e.g. 400L"/></div>
+          <div class="afg"><div class="afl">University</div><input class="afi" id="alu-uni" placeholder="University"/></div>
+          <div class="afg"><div class="afl">Occupation</div><input class="afi" id="alu-occ" placeholder="e.g. Engineer"/></div>
+          <div class="afg"><div class="afl">Religion</div><select class="afs" id="alu-rel"><option value="">Select</option><option>Christianity</option><option>Islam</option><option>Others</option></select></div>
+          <div class="afg"><div class="afl">Complexion</div><select class="afs" id="alu-comp"><option value="">Select</option><option>Fair</option><option>Light</option><option>Brown</option><option>Dark</option><option>Ebony</option></select></div>
+          <div class="afg"><div class="afl">Genotype</div><select class="afs" id="alu-geno"><option value="">Select</option><option>AA</option><option>AS</option><option>SS</option><option>AC</option></select></div>
+          <div class="afg"><div class="afl">Status</div><select class="afs" id="alu-stat"><option value="">Select</option><option>Single</option><option>Divorced</option><option>Widowed</option></select></div>
+          <div class="afg full"><div class="afl">Request / What They're Looking For</div><textarea class="aft" id="alu-req" placeholder="e.g. Looking for a serious relationship..."></textarea></div>
+          <div class="afg full"><div class="afl">Type of Partner Wanted</div><input class="afi" id="alu-want" placeholder="e.g. Caring, God-fearing..."/></div>
+          <div class="afg full"><div class="afl">📷 Photo (Upload from device)</div>
+            <div class="pua"><input type="file" accept="image/*" onchange="handlePhoto(this,'alu-prev','alu-pd')"/><div class="puic">📷</div><p>Click or drag to upload</p><img class="photo-prev" id="alu-prev"/></div>
+          </div>
+        </div>
+        <button class="asub asub-g" onclick="addLinkup()">➕ ADD LINK-UP</button>
+        <div class="asucc" id="alu-ok">✅ Link-up added!</div>
+        <div class="alist"><div class="alist-t">Link-Ups (<span id="alu-cnt">0</span>)</div><div id="alu-list"></div></div>
+      </div>
+      <!-- BOOKS TAB -->
+      <div id="at-b" class="asec">
+        <div class="af-grid">
+          <div class="afg full"><div class="afl">Book Title</div><input class="afi" id="ab-title" placeholder="Book title"/></div>
+          <div class="afg"><div class="afl">Author</div><input class="afi" id="ab-author" placeholder="Author name"/></div>
+          <div class="afg"><div class="afl">Price (₦)</div><input class="afi" id="ab-price" placeholder="e.g. 3,500"/></div>
+          <div class="afg full"><div class="afl">Description</div><textarea class="aft" id="ab-desc" placeholder="Short description..."></textarea></div>
+          <div class="afg full"><div class="afl">📷 Book Cover (Upload)</div>
+            <div class="pua"><input type="file" accept="image/*" onchange="handlePhoto(this,'ab-prev','ab-pd')"/><div class="puic">📚</div><p>Click to upload cover</p><img class="photo-prev" id="ab-prev"/></div>
+          </div>
+        </div>
+        <button class="asub asub-g" onclick="addBook()">➕ ADD BOOK</button>
+        <div class="asucc" id="ab-ok">✅ Book added!</div>
+        <div class="alist"><div class="alist-t">Books (<span id="ab-cnt">0</span>)</div><div id="ab-list"></div></div>
+      </div>
+      <!-- TESTIMONIALS TAB -->
+      <div id="at-t" class="asec">
+        <div class="af-grid">
+          <div class="afg full"><div class="afl">Member Name</div><input class="afi" id="at-name" placeholder="Member name"/></div>
+          <div class="afg full"><div class="afl">Testimonial</div><textarea class="aft" id="at-text" placeholder="What they said..."></textarea></div>
+          <div class="afg"><div class="afl">Location</div><input class="afi" id="at-loc" placeholder="e.g. Lagos"/></div>
+          <div class="afg"><div class="afl">Stars (1-5)</div><select class="afs" id="at-stars"><option>5</option><option>4</option><option>3</option><option>2</option><option>1</option></select></div>
+        </div>
+        <button class="asub" onclick="addTesti()">➕ ADD TESTIMONIAL</button>
+        <div class="asucc" id="at-ok">✅ Testimonial added!</div>
+        <div class="alist"><div class="alist-t">Testimonials (<span id="at-cnt">0</span>)</div><div id="at-list"></div></div>
+      </div>
+      <!-- ANNOUNCEMENTS TAB -->
+      <div id="at-a" class="asec">
+        <div class="af-grid">
+          <div class="afg full"><div class="afl">Title</div><input class="afi" id="aa-title" placeholder="Announcement title"/></div>
+          <div class="afg full"><div class="afl">Message</div><textarea class="aft" id="aa-text" placeholder="Full message..."></textarea></div>
+          <div class="afg"><div class="afl">Icon (emoji)</div><input class="afi" id="aa-icon" placeholder="e.g. 🔥"/></div>
+          <div class="afg"><div class="afl">Date Label</div><input class="afi" id="aa-date" placeholder="e.g. March 2026"/></div>
+        </div>
+        <button class="asub" onclick="addAnn()">📢 POST</button>
+        <div class="asucc" id="aa-ok">✅ Posted!</div>
+        <div class="alist"><div class="alist-t">Announcements (<span id="aa-cnt">0</span>)</div><div id="aa-list"></div></div>
+      </div>
+      <!-- VIP TAB -->
+      <div id="at-v" class="asec">
+        <div class="af-grid">
+          <div class="afg full"><div class="afl">Plan Name</div><input class="afi" id="av-name" placeholder="e.g. Gold Member"/></div>
+          <div class="afg"><div class="afl">Price</div><input class="afi" id="av-price" placeholder="e.g. ₦5,000"/></div>
+          <div class="afg"><div class="afl">Period</div><input class="afi" id="av-period" placeholder="e.g. per month"/></div>
+          <div class="afg"><div class="afl">Icon (emoji)</div><input class="afi" id="av-icon" placeholder="e.g. 👑"/></div>
+          <div class="afg full"><div class="afl">Features (one per line)</div><textarea class="aft" id="av-feats" placeholder="Priority matching&#10;3 introductions&#10;VIP badge"></textarea></div>
+          <div class="afg full"><div class="afl">Most Popular?</div><select class="afs" id="av-hot"><option value="no">No</option><option value="yes">Yes</option></select></div>
+        </div>
+        <button class="asub asub-g" onclick="addVIP()">➕ ADD PLAN</button>
+        <div class="asucc" id="av-ok">✅ VIP Plan added!</div>
+        <div class="alist"><div class="alist-t">VIP Plans (<span id="av-cnt">0</span>)</div><div id="av-list"></div></div>
+      </div>
+      <!-- WA GROUP TAB -->
+      <div id="at-wg" class="asec">
+        <div class="wab"><h4>📲 WhatsApp Group Invite Link</h4>
+          <div class="af-grid">
+            <div class="afg full"><div class="afl">Group Invite Link</div><input class="afi" id="wg-link" placeholder="https://chat.whatsapp.com/..."/></div>
+            <div class="afg full"><div class="afl">Group Description</div><textarea class="aft" id="wg-desc" placeholder="Describe your WhatsApp group..."></textarea></div>
+          </div>
+          <button class="asub" onclick="saveWAG()" style="margin-top:10px">💾 SAVE</button>
+          <div class="asucc" id="wg-ok">✅ Saved!</div>
+        </div>
+      </div>
+      <!-- SETTINGS TAB -->
+      <div id="at-s" class="asec">
+        <div class="wab"><h4>🔐 Change Admin Password</h4>
+          <div class="af-grid">
+            <div class="afg full"><div class="afl">Current Password</div><input type="password" class="afi" id="sp-cur" placeholder="Current password"/></div>
+            <div class="afg full"><div class="afl">New Password</div><input type="password" class="afi" id="sp-new" placeholder="New password (min 8 chars)"/></div>
+            <div class="afg full"><div class="afl">Confirm New Password</div><input type="password" class="afi" id="sp-con" placeholder="Confirm new password"/></div>
+          </div>
+          <button class="asub" onclick="changePass()" style="margin-top:10px">🔒 UPDATE PASSWORD</button>
+          <div class="asucc" id="sp-ok">✅ Password updated!</div>
+          <div class="aerr" id="sp-err"></div>
+        </div>
+        <div class="wab" style="margin-top:16px"><h4>📊 Live Stats</h4>
+          <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px">
+            <div style="background:var(--b3);padding:14px;border-radius:8px;text-align:center"><div style="font-family:var(--font-h);font-size:1.6rem;color:var(--r)" id="st-l">0</div><div style="font-size:.65rem;color:var(--gr);text-transform:uppercase;letter-spacing:1px">Ladies</div></div>
+            <div style="background:var(--b3);padding:14px;border-radius:8px;text-align:center"><div style="font-family:var(--font-h);font-size:1.6rem;color:var(--g)" id="st-lu">0</div><div style="font-size:.65rem;color:var(--gr);text-transform:uppercase;letter-spacing:1px">Link-Ups</div></div>
+            <div style="background:var(--b3);padding:14px;border-radius:8px;text-align:center"><div style="font-family:var(--font-h);font-size:1.6rem;color:var(--r)" id="st-b">0</div><div style="font-size:.65rem;color:var(--gr);text-transform:uppercase;letter-spacing:1px">Books</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav id="nav">
+  <div class="nav-inner">
+    <a href="#hero" class="nav-logo">MEET YOUR MATCH <small>WITH STUNIE ❤️</small></a>
+    <button class="nav-toggle" onclick="document.getElementById('nl').classList.toggle('open')">☰</button>
+    <div class="nav-links" id="nl">
+      <a href="#ladies" onclick="this.closest('#nl').classList.remove('open')">Ladies</a>
+      <a href="#linkup" onclick="this.closest('#nl').classList.remove('open')">Link-Up</a>
+      <a href="#books" onclick="this.closest('#nl').classList.remove('open')">Books</a>
+      <a href="#testimonials" onclick="this.closest('#nl').classList.remove('open')">Reviews</a>
+      <a href="#vip" onclick="this.closest('#nl').classList.remove('open')">VIP</a>
+      <a href="#wagroup" onclick="this.closest('#nl').classList.remove('open')">WA Group</a>
+      <a href="#referral" onclick="this.closest('#nl').classList.remove('open')">Refer</a>
+      <a href="#about" onclick="this.closest('#nl').classList.remove('open')">Contact</a>
+      <button class="nav-admin" onclick="openLogin()">⚙️ Admin</button>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div><div class="hero-grid"></div>
+  <div class="hero-inner">
+    <div class="hero-pill">💘 Nigeria's #1 Matchmaking Service</div>
+    <h1 class="hero-h1">Meet Your<br/><em>Perfect</em> <strong>Match</strong> ❤️</h1>
+    <p class="hero-p">Real connections. Verified profiles. Personal introductions. Stunie has helped hundreds of Nigerian singles find meaningful relationships — you could be next.</p>
+    <div class="hero-cta">
+      <a href="#ladies" class="btn btn-red">Browse Ladies 👩</a>
+      <a href="#submit" class="btn btn-gold">Submit Request 📝</a>
+      <a href="https://wa.me/2349152762564" target="_blank" class="btn btn-ghost">WhatsApp Stunie 💬</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hstat"><div class="hstat-n" id="hs-p">0</div><div class="hstat-l">Profiles Live</div></div>
+      <div class="hstat"><div class="hstat-n">500+</div><div class="hstat-l">Happy Members</div></div>
+      <div class="hstat"><div class="hstat-n">100+</div><div class="hstat-l">Matches Made</div></div>
+      <div class="hstat"><div class="hstat-n">2</div><div class="hstat-l">WA Numbers</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div id="ticker"><div class="ticker-inner"><span class="ticker-item">💘 New profiles weekly <span class="ticker-dot">✦</span></span><span class="ticker-item">📲 Connect via WhatsApp <span class="ticker-dot">✦</span></span><span class="ticker-item">🔒 100% Confidential <span class="ticker-dot">✦</span></span><span class="ticker-item">👑 VIP Plans Available <span class="ticker-dot">✦</span></span><span class="ticker-item">💚 Real People Real Connections <span class="ticker-dot">✦</span></span><span class="ticker-item">📚 Relationship Books In Stock <span class="ticker-dot">✦</span></span><span class="ticker-item">💘 New profiles weekly <span class="ticker-dot">✦</span></span><span class="ticker-item">📲 Connect via WhatsApp <span class="ticker-dot">✦</span></span><span class="ticker-item">🔒 100% Confidential <span class="ticker-dot">✦</span></span><span class="ticker-item">👑 VIP Plans Available <span class="ticker-dot">✦</span></span><span class="ticker-item">💚 Real People Real Connections <span class="ticker-dot">✦</span></span><span class="ticker-item">📚 Relationship Books In Stock <span class="ticker-dot">✦</span></span></div></div>
+<div class="divider"></div>
+
+<!-- ANNOUNCEMENTS -->
+<section id="announcements"><div class="container">
+  <div class="sec-head fia"><div class="tag">📢 Latest Updates</div><h2 class="sec-title">Announcements & <span>News</span></h2><p class="sec-sub">Stay updated with the latest from Stunie's matchmaking service.</p></div>
+  <div class="announce-list fia" id="ann-list">
+    <div class="announce-card"><div class="ann-icon">🔥</div><div><div class="ann-date">March 2026</div><div class="ann-title">Platform is Now Live!</div><div class="ann-body">Welcome to Meet Your Match With Stunie — Nigeria's trusted matchmaking platform. Browse profiles, submit requests, and find your perfect match today!</div></div></div>
+    <div class="announce-card"><div class="ann-icon">💚</div><div><div class="ann-date">March 2026</div><div class="ann-title">New Profiles Coming Weekly</div><div class="ann-body">Fresh verified profiles are added every week. Join the WhatsApp group to get notified first!</div></div></div>
+  </div>
+</div></section>
+<div class="divider"></div>
+
+<!-- SINGLE LADIES -->
+<section id="ladies"><div class="container">
+  <div class="sec-head fia"><div class="tag">👩 Available Profiles</div><h2 class="sec-title">Single Ladies <span>Available</span></h2><p class="sec-sub">Browse verified profiles. Click Connect to reach Stunie on WhatsApp.</p></div>
+  <div class="search-bar fia">
+    <input class="search-input" id="sl-q" placeholder="🔍 Search by name, location, religion..." oninput="rL()"/>
+    <select class="search-select" id="sl-rel" onchange="rL()"><option value="">All Religions</option><option>Christianity</option><option>Islam</option><option>Others</option></select>
+    <select class="search-select" id="sl-comp" onchange="rL()"><option value="">All Complexions</option><option>Fair</option><option>Light</option><option>Brown</option><option>Dark</option><option>Ebony</option></select>
+    <button class="search-btn" onclick="clrS('sl')">Clear</button>
+  </div>
+  <div class="profiles-grid fia" id="ladies-grid"></div>
+</div></section>
+<div class="divider"></div>
+
+<!-- LINKUP -->
+<section id="linkup"><div class="container">
+  <div class="sec-head fia"><div class="tag">💛 Link-Up Zone</div><h2 class="sec-title">Link-Up <span>Requests</span></h2><p class="sec-sub">People actively looking for their match. Connect through Stunie.</p></div>
+  <div class="search-bar fia">
+    <input class="search-input" id="lu-q" placeholder="🔍 Search by name, location..." oninput="rLU()"/>
+    <select class="search-select" id="lu-gf" onchange="rLU()"><option value="">All Genders</option><option>Male</option><option>Female</option></select>
+    <select class="search-select" id="lu-rf" onchange="rLU()"><option value="">All Religions</option><option>Christianity</option><option>Islam</option><option>Others</option></select>
+    <button class="search-btn" onclick="clrS('lu')">Clear</button>
+  </div>
+  <div class="profiles-grid fia" id="linkup-grid"></div>
+</div></section>
+<div class="divider"></div>
+
+<!-- SUBMIT -->
+<section id="submit"><div class="container">
+  <div class="sec-head fia"><div class="tag">📝 Join The List</div><h2 class="sec-title">Submit Your <span>Request</span></h2><p class="sec-sub">Fill in your details and Stunie will connect you on WhatsApp.</p></div>
+  <div class="form-box fia">
+    <div class="form-grid">
+      <div class="fg full"><div class="fl">♦️ Full Name</div><input class="fi" id="sf-name" placeholder="Your full name"/></div>
+      <div class="fg"><div class="fl">♦️ Age</div><input class="fi" id="sf-age" placeholder="Your age"/></div>
+      <div class="fg"><div class="fl">♦️ Gender</div><select class="fs" id="sf-gen"><option value="">Select</option><option>Male</option><option>Female</option></select></div>
+      <div class="fg"><div class="fl">♦️ Department</div><input class="fi" id="sf-dept" placeholder="Your dept"/></div>
+      <div class="fg"><div class="fl">♦️ Level</div><input class="fi" id="sf-lev" placeholder="e.g. 300L"/></div>
+      <div class="fg"><div class="fl">♦️ University</div><input class="fi" id="sf-uni" placeholder="Your university"/></div>
+      <div class="fg"><div class="fl">♦️ Occupation</div><input class="fi" id="sf-occ" placeholder="Your occupation"/></div>
+      <div class="fg"><div class="fl">♦️ Religion</div><select class="fs" id="sf-rel"><option value="">Select</option><option>Christianity</option><option>Islam</option><option>Others</option></select></div>
+      <div class="fg"><div class="fl">♦️ State of Origin</div><input class="fi" id="sf-state" placeholder="Your state"/></div>
+      <div class="fg"><div class="fl">♦️ Current Location</div><input class="fi" id="sf-loc" placeholder="City / State"/></div>
+      <div class="fg"><div class="fl">♦️ Status</div><select class="fs" id="sf-stat"><option value="">Select</option><option>Single</option><option>Divorced</option><option>Widowed</option></select></div>
+      <div class="fg"><div class="fl">♦️ Complexion</div><select class="fs" id="sf-comp"><option value="">Select</option><option>Fair</option><option>Light</option><option>Brown</option><option>Dark</option><option>Ebony</option></select></div>
+      <div class="fg"><div class="fl">♦️ Genotype</div><select class="fs" id="sf-geno"><option value="">Select</option><option>AA</option><option>AS</option><option>SS</option><option>AC</option></select></div>
+      <div class="fg full"><div class="fl">♦️ Type of Partner You Want</div><textarea class="ft" id="sf-want" placeholder="Describe your ideal partner..."></textarea></div>
+      <div class="fg full"><div class="fl">♦️ Your WhatsApp Number</div><input class="fi" id="sf-phone" placeholder="+234 XXX XXX XXXX"/></div>
+    </div>
+    <button class="form-submit" onclick="submitForm()">📲 SEND REQUEST TO STUNIE ON WHATSAPP</button>
+    <p class="form-note">Your details go directly to Stunie's WhatsApp. <span>100% confidential.</span></p>
+  </div>
+</div></section>
+<div class="divider"></div>
+
+<!-- BOOKS -->
+<section id="books"><div class="container">
+  <div class="sec-head fia"><div class="tag">📚 Stunie's Library</div><h2 class="sec-title">Relationship <span>Books</span></h2><p class="sec-sub">Handpicked books to help you build better relationships. Order via WhatsApp.</p></div>
+  <div class="books-grid fia" id="books-grid"></div>
+</div></section>
+<div class="divider"></div>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials"><div class="container">
+  <div class="sec-head fia"><div class="tag">⭐ Success Stories</div><h2 class="sec-title">What Our <span>Members Say</span></h2><p class="sec-sub">Real people. Real results.</p></div>
+  <div class="testi-grid fia" id="testi-grid">
+    <div class="testi-card"><div class="testi-stars">★★★★★</div><div class="tq">"</div><div class="testi-text">I joined not expecting much but within 2 weeks, Stunie connected me with someone amazing. We are still talking and things are going great!</div><div class="testi-name">Chiamaka O.</div><div class="testi-meta">Matched via Stunie • Lagos</div></div>
+    <div class="testi-card"><div class="testi-stars">★★★★★</div><div class="tq">"</div><div class="testi-text">Very professional and discreet. I submitted my details and Stunie personally matched me. Highly recommended!</div><div class="testi-name">Emmanuel K.</div><div class="testi-meta">Matched via Stunie • Abuja</div></div>
+    <div class="testi-card"><div class="testi-stars">★★★★★</div><div class="tq">"</div><div class="testi-text">I was sceptical at first but now I am a believer! Met my girlfriend through this platform. God bless Stunie!</div><div class="testi-name">Biodun A.</div><div class="testi-meta">Matched via Stunie • Ibadan</div></div>
+  </div>
+</div></section>
+<div class="divider"></div>
+
+<!-- VIP -->
+<section id="vip"><div class="container">
+  <div class="sec-head fia"><div class="tag">👑 Exclusive Access</div><h2 class="sec-title">VIP <span>Membership</span></h2><p class="sec-sub">Priority matching, exclusive profiles, and personal attention from Stunie.</p></div>
+  <div class="vip-grid fia" id="vip-grid">
+    <div class="vip-card"><div class="vip-ic">🥈</div><div class="vip-tier">Silver Plan</div><div class="vip-price">₦2,000</div><div class="vip-period">one-time</div><ul class="vip-features"><li>Profile listed 30 days</li><li>1 match introduction</li><li>WhatsApp follow-up</li></ul><a href="https://wa.me/2349152762564?text=Hi%20Stunie!%20I%20want%20the%20Silver%20VIP%20Plan." target="_blank" class="vip-btn">Get Silver 💬</a></div>
+    <div class="vip-card hot"><div class="vip-ic">👑</div><div class="vip-tier">Gold Plan</div><div class="vip-price">₦5,000</div><div class="vip-period">per month</div><ul class="vip-features"><li>Priority listing</li><li>Up to 3 introductions</li><li>VIP badge on profile</li><li>Direct Stunie access</li><li>Monthly check-in</li></ul><a href="https://wa.me/2349152762564?text=Hi%20Stunie!%20I%20want%20the%20Gold%20VIP%20Plan." target="_blank" class="vip-btn">Get Gold 👑</a></div>
+    <div class="vip-card"><div class="vip-ic">💎</div><div class="vip-tier">Diamond Plan</div><div class="vip-price">₦10,000</div><div class="vip-period">per month</div><ul class="vip-features"><li>Top of all results</li><li>Unlimited introductions</li><li>Diamond badge</li><li>24/7 Stunie access</li><li>Personal session</li></ul><a href="https://wa.me/2349152762564?text=Hi%20Stunie!%20I%20want%20the%20Diamond%20VIP%20Plan." target="_blank" class="vip-btn">Get Diamond 💎</a></div>
+  </div>
+</div></section>
+<div class="divider"></div>
+
+<!-- WA GROUP -->
+<section id="wagroup"><div class="container">
+  <div class="sec-head fia"><div class="tag">💬 Join The Community</div><h2 class="sec-title">Join Our <span>WhatsApp Group</span></h2><p class="sec-sub">Get first access to new profiles, success stories, and exclusive updates.</p></div>
+  <div class="wagroup-box fia">
+    <div class="wagroup-icon">📲</div>
+    <h3>Stunie's Matchmaking Group</h3>
+    <p id="wag-desc-pub">Join our active WhatsApp group to get first access to new profiles, success stories, matchmaking tips, and exclusive member benefits. It's free to join!</p>
+    <div class="wagroup-link"><span class="wagroup-url" id="wag-url-pub">Group link coming soon — contact Stunie on WhatsApp for now!</span><button class="copy-btn" onclick="copyWAG()">📋 COPY</button></div>
+    <a id="wag-join" href="https://wa.me/2349152762564" target="_blank" class="btn btn-green">📲 Join WhatsApp Group Now</a>
+    <div class="wagroup-perks">
+      <div class="wp-item"><div class="wp-ic">🔔</div><div class="wp-txt"><b>First Alerts</b>New profiles before anyone</div></div>
+      <div class="wp-item"><div class="wp-ic">💚</div><div class="wp-txt"><b>Free to Join</b>No fees whatsoever</div></div>
+      <div class="wp-item"><div class="wp-ic">🎁</div><div class="wp-txt"><b>Member Perks</b>Exclusive group deals</div></div>
+    </div>
+  </div>
+</div></section>
+<div class="divider"></div>
+
+<!-- REFERRAL -->
+<section id="referral"><div class="container">
+  <div class="sec-head fia"><div class="tag">🔗 Share & Earn</div><h2 class="sec-title">Refer a <span>Friend</span></h2><p class="sec-sub">Share this platform and earn rewards from Stunie!</p></div>
+  <div class="ref-box fia">
+    <p style="color:var(--lgr);font-size:.86rem;line-height:1.8;margin-bottom:14px">Copy the link and share on WhatsApp, Instagram, or anywhere. Every friend you bring earns you a reward! 🎁</p>
+    <div class="ref-link-row"><span class="ref-url" id="ref-url">Loading...</span><button class="copy-btn" onclick="cpRef()">📋 COPY</button></div>
+    <div class="ref-share">
+      <button class="btn btn-green" onclick="shrWA()" style="font-size:.75rem;padding:10px 20px">📲 Share on WhatsApp</button>
+      <button class="btn btn-ghost" onclick="cpRef()" style="font-size:.75rem;padding:10px 20px">📋 Copy Link</button>
+    </div>
+    <div class="ref-perks">
+      <div class="rp-item"><div class="rp-ic">🎁</div><div class="rp-txt"><b>Refer 1</b>Free listing upgrade</div></div>
+      <div class="rp-item"><div class="rp-ic">⭐</div><div class="rp-txt"><b>Refer 3</b>Free Silver Plan</div></div>
+      <div class="rp-item"><div class="rp-ic">👑</div><div class="rp-txt"><b>Refer 5+</b>Free Gold VIP 1 month</div></div>
+    </div>
+  </div>
+</div></section>
+<div class="divider"></div>
+
+<!-- ABOUT -->
+<section id="about"><div class="container">
+  <div class="sec-head fia"><div class="tag">💌 About Us</div><h2 class="sec-title">About <span>Stunie</span></h2></div>
+  <div class="about-grid fia">
+    <div class="about-card"><h3>❤️ Our Mission</h3><p>Meet Your Match With Stunie is dedicated to helping genuine Nigerian singles find meaningful relationships. We believe everyone deserves love and we are here to make that connection happen — safely, discreetly, and personally.</p></div>
+    <div class="about-card"><h3>📲 Contact Stunie</h3>
+      <div class="contact-list">
+        <div class="cl-item">📱 <a href="https://wa.me/2349152762564" target="_blank">+234 915 276 2564</a></div>
+        <div class="cl-item">📱 <a href="https://wa.me/2349138183916" target="_blank">+234 913 818 3916</a></div>
+        <div class="cl-item">🕐 Mon–Sat: 8am – 9pm</div>
+        <div class="cl-item">📍 Nigeria — Serving nationwide</div>
+      </div>
+      <a href="https://wa.me/2349152762564?text=Hi%20Stunie!%20I%20found%20your%20matchmaking%20platform%20and%20I%27m%20interested." target="_blank" class="btn btn-red" style="margin-top:18px;font-size:.75rem;padding:11px 22px">💬 Message Stunie Now</a>
+    </div>
+  </div>
+</div></section>
+
+<footer>
+  <div class="f-logo">MEET YOUR MATCH WITH STUNIE ❤️</div>
+  <div class="f-sub">Nigeria's Trusted Matchmaking Service</div>
+  <div class="f-links"><a href="#ladies">Ladies</a><a href="#linkup">Link-Up</a><a href="#submit">Submit</a><a href="#books">Books</a><a href="#vip">VIP</a><a href="#wagroup">WA Group</a><a href="#about">Contact</a></div>
+  <div class="f-copy">© 2026 Meet Your Match With Stunie. All rights reserved. Made with ❤️</div>
+</footer>
+
+<script>
+// ── AUTH ──
+const U='Stunie'; let P='Stunie234++'; let tries=0,lock=0;
+function doLogin(){
+  if(Date.now()<lock){toast('⏳ Locked. Wait '+(Math.ceil((lock-Date.now())/1000))+'s');return;}
+  const u=g('lf-user').value.trim(),p=g('lf-pass').value;
+  if(u===U&&p===P){tries=0;g('lf-user').value='';g('lf-pass').value='';g('login-err').style.display='none';closeLogin();g('admin-ov').classList.add('on');ralAll();updAS();}
+  else{tries++;if(tries>=5){lock=Date.now()+60000;tries=0;serr('login-err','🔒 Locked for 60s. Too many attempts.');}else{serr('login-err','❌ Wrong credentials. '+(5-tries)+' left.');}g('lf-pass').value='';}
+}
+function serr(id,msg){const e=g(id);e.textContent=msg;e.style.display='block';}
+function openLogin(){g('login-ov').classList.add('on');setTimeout(()=>g('lf-user').focus(),100);}
+function closeLogin(){g('login-ov').classList.remove('on');g('login-err').style.display='none';}
+function closeAdmin(){g('admin-ov').classList.remove('on');}
+function stab(id,btn){document.querySelectorAll('.asec').forEach(s=>s.classList.remove('on'));document.querySelectorAll('.atab').forEach(t=>t.classList.remove('on'));g(id).classList.add('on');btn.classList.add('on');}
+function changePass(){
+  const c=g('sp-cur').value,n=g('sp-new').value,cf=g('sp-con').value,err=g('sp-err');
+  err.style.display='none';
+  if(c!==P){serr('sp-err','❌ Current password wrong.');return;}
+  if(n.length<8){serr('sp-err','❌ Minimum 8 characters.');return;}
+  if(n!==cf){serr('sp-err','❌ Passwords do not match.');return;}
+  P=n;['sp-cur','sp-new','sp-con'].forEach(i=>g(i).value='');ok('sp-ok');toast('✅ Password updated!');
+}
+
+// ── DATA ──
+let D={ladies:[],linkups:[],books:[],testis:[],anns:[],vips:[],wagL:'',wagD:''};
+let PD={};
+function save(){try{localStorage.setItem('stunie3',JSON.stringify(D));}catch(e){}}
+function load(){try{const d=localStorage.getItem('stunie3');if(d)D={...D,...JSON.parse(d)};}catch(e){}}
+
+// ── PHOTO ──
+function handlePhoto(inp,prevId,key){
+  const f=inp.files[0];if(!f)return;
+  const r=new FileReader();
+  r.onload=e=>{PD[key]=e.target.result;const p=g(prevId);if(p){p.src=e.target.result;p.style.display='block';}};
+  r.readAsDataURL(f);
+}
+
+// ── WA ──
+const WA='2349152762564';
+function wa(msg,num=WA){return`https://wa.me/${num}?text=${encodeURIComponent(msg)}`;}
+
+// ── TOAST ──
+function toast(msg){const t=g('toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2500);}
+
+// ── ADD FUNCTIONS ──
+function addLady(){
+  const name=v('al-name');if(!name){alert('Enter name');return;}
+  D.ladies.push({id:Date.now(),name,age:v('al-age'),state:v('al-state'),loc:v('al-loc'),dept:v('al-dept'),lev:v('al-lev'),uni:v('al-uni'),occ:v('al-occ'),rel:v('al-rel'),comp:v('al-comp'),geno:v('al-geno'),stat:v('al-stat'),want:v('al-want'),about:v('al-about'),photo:PD['al-pd']||''});
+  save();rL();ralAll();ok('al-ok');clrF(['al-name','al-age','al-state','al-loc','al-dept','al-lev','al-uni','al-occ','al-want','al-about'],['al-rel','al-comp','al-geno','al-stat']);delete PD['al-pd'];rprev('al-prev');updS();
+}
+function addLinkup(){
+  const name=v('alu-name');if(!name){alert('Enter name');return;}
+  D.linkups.push({id:Date.now(),name,age:v('alu-age'),gen:v('alu-gen'),state:v('alu-state'),loc:v('alu-loc'),dept:v('alu-dept'),lev:v('alu-lev'),uni:v('alu-uni'),occ:v('alu-occ'),rel:v('alu-rel'),comp:v('alu-comp'),geno:v('alu-geno'),stat:v('alu-stat'),req:v('alu-req'),want:v('alu-want'),photo:PD['alu-pd']||''});
+  save();rLU();ralAll();ok('alu-ok');clrF(['alu-name','alu-age','alu-state','alu-loc','alu-dept','alu-lev','alu-uni','alu-occ','alu-req','alu-want'],['alu-gen','alu-rel','alu-comp','alu-geno','alu-stat']);delete PD['alu-pd'];rprev('alu-prev');updS();
+}
+function addBook(){
+  const title=v('ab-title');if(!title){alert('Enter title');return;}
+  D.books.push({id:Date.now(),title,author:v('ab-author'),price:v('ab-price'),desc:v('ab-desc'),photo:PD['ab-pd']||''});
+  save();rB();ralAll();ok('ab-ok');clrF(['ab-title','ab-author','ab-price','ab-desc'],[]);delete PD['ab-pd'];rprev('ab-prev');updS();
+}
+function addTesti(){
+  const name=v('at-name'),text=v('at-text');if(!name||!text){alert('Fill name and text');return;}
+  D.testis.push({id:Date.now(),name,text,loc:v('at-loc'),stars:parseInt(v('at-stars'))||5});
+  save();rT();ralAll();ok('at-ok');clrF(['at-name','at-text','at-loc'],[]);
+}
+function addAnn(){
+  const title=v('aa-title');if(!title){alert('Enter title');return;}
+  D.anns.unshift({id:Date.now(),title,text:v('aa-text'),icon:v('aa-icon')||'📢',date:v('aa-date')||new Date().toLocaleDateString('en-GB',{month:'long',year:'numeric'})});
+  save();rA();ralAll();ok('aa-ok');clrF(['aa-title','aa-text','aa-icon','aa-date'],[]);
+}
+function addVIP(){
+  const name=v('av-name');if(!name){alert('Enter name');return;}
+  D.vips.push({id:Date.now(),name,price:v('av-price'),period:v('av-period'),icon:v('av-icon')||'👑',feats:v('av-feats').split('\n').filter(f=>f.trim()),hot:v('av-hot')==='yes'});
+  save();rV();ralAll();ok('av-ok');clrF(['av-name','av-price','av-period','av-icon','av-feats'],[]);
+}
+function saveWAG(){
+  D.wagL=v('wg-link');D.wagD=v('wg-desc');save();rWAG();ok('wg-ok');toast('✅ Group link saved!');
+}
+
+// ── RENDER PUBLIC ──
+function rL(){
+  const gr=g('ladies-grid'),q=g('sl-q').value.toLowerCase(),rel=g('sl-rel').value,comp=g('sl-comp').value;
+  let list=D.ladies.filter(l=>{const m=!q||[l.name,l.loc,l.state,l.dept,l.uni,l.occ].join(' ').toLowerCase().includes(q);return m&&(!rel||l.rel===rel)&&(!comp||l.comp===comp);});
+  gr.innerHTML=list.length?list.map(l=>pCard(l,'red')).join(''):emS('💝','No profiles match your search. Try adjusting the filters.','https://wa.me/'+WA,'Contact Stunie 💬');
+}
+function rLU(){
+  const gr=g('linkup-grid'),q=g('lu-q').value.toLowerCase(),gf=g('lu-gf').value,rf=g('lu-rf').value;
+  let list=D.linkups.filter(l=>{const m=!q||[l.name,l.loc,l.state,l.occ].join(' ').toLowerCase().includes(q);return m&&(!gf||l.gen===gf)&&(!rf||l.rel===rf);});
+  gr.innerHTML=list.length?list.map(l=>pCard(l,'gold')).join(''):emS('🤝','No link-up requests match your filter yet.',null,null);
+}
+function rB(){
+  const gr=g('books-grid');
+  if(!D.books.length){gr.innerHTML=emS('📖','No books listed yet. Contact Stunie to ask about available books!',wa('Hi Stunie! I want to ask about your relationship books.'),'Ask About Books 📚');return;}
+  gr.innerHTML=D.books.map(b=>{const msg=`Hi Stunie! I want to order "${b.title}"${b.price?' (₦'+b.price+')':''}. Please let me know how to proceed.`;return`<div class="book-card"><div class="book-img">${b.photo?`<img src="${b.photo}" alt="${b.title}"/>`:'<div class="book-img-ph"><div style="font-size:2.5rem">📚</div></div>'}</div><div class="book-body"><div class="book-title">${b.title}</div>${b.author?`<div class="book-author">by ${b.author}</div>`:''} ${b.price?`<div class="book-price">₦${b.price}</div>`:''} ${b.desc?`<div class="book-desc">${b.desc}</div>`:''}<a href="${wa(msg)}" target="_blank" class="book-btn">📲 Order on WhatsApp</a></div></div>`;}).join('');
+}
+function rT(){
+  const gr=g('testi-grid');if(!D.testis.length)return;
+  const st=n=>'★'.repeat(n)+'☆'.repeat(5-n);
+  gr.innerHTML=D.testis.map(t=>`<div class="testi-card"><div class="testi-stars">${st(t.stars||5)}</div><div class="tq">"</div><div class="testi-text">${t.text}</div><div class="testi-name">${t.name}</div><div class="testi-meta">Matched via Stunie${t.loc?' • '+t.loc:''}</div></div>`).join('');
+}
+function rA(){
+  const el=g('ann-list');if(!D.anns.length)return;
+  el.innerHTML=D.anns.map(a=>`<div class="announce-card"><div class="ann-icon">${a.icon}</div><div><div class="ann-date">${a.date}</div><div class="ann-title">${a.title}</div>${a.text?`<div class="ann-body">${a.text}</div>`:''}</div></div>`).join('');
+}
+function rV(){
+  const gr=g('vip-grid');if(!D.vips.length)return;
+  gr.innerHTML=D.vips.map(vp=>{const msg=`Hi Stunie! I want the ${vp.name} (${vp.price} ${vp.period}).`;return`<div class="vip-card ${vp.hot?'hot':''}"><div class="vip-ic">${vp.icon}</div><div class="vip-tier">${vp.name}</div><div class="vip-price">${vp.price}</div><div class="vip-period">${vp.period}</div><ul class="vip-features">${vp.feats.map(f=>`<li>${f}</li>`).join('')}</ul><a href="${wa(msg)}" target="_blank" class="vip-btn">Get ${vp.name} 💬</a></div>`;}).join('');
+}
+function rWAG(){
+  g('wag-url-pub').textContent=D.wagL||'Group link coming soon — contact Stunie on WhatsApp for now!';
+  if(D.wagD)g('wag-desc-pub').textContent=D.wagD;
+  if(D.wagL){g('wag-join').href=D.wagL;g('wag-join').onclick=null;}
+  if(g('wg-link'))g('wg-link').value=D.wagL||'';
+  if(g('wg-desc'))g('wg-desc').value=D.wagD||'';
+}
+
+// ── PROFILE CARD ──
+function pCard(l,theme){
+  const gold=theme==='gold',gen=l.gen||'Female';
+  const ph=l.photo?`<img src="${l.photo}" alt="${l.name}" style="width:100%;height:100%;object-fit:cover"/>`:`<div class="card-img-ph"><div class="ic">${gen==='Male'?'👨':'👩'}</div><p>Photo pending</p></div>`;
+  const badge=gold?`<div class="card-badge badge-gold">${gen} 💛</div>`:`<div class="card-badge badge-red">Available ✓</div>`;
+  const msg=gold?`Hi Stunie! I saw ${l.name}'s link-up request. I'm interested in connecting. Please assist.`:`Hi Stunie! I saw ${l.name}'s profile and I'm interested. Please connect me.`;
+  const bc=gold?'card-btn card-btn-gold':'card-btn';
+  return`<div class="profile-card"><div class="card-img">${ph}${badge}</div><div class="card-body"><div class="card-name">${l.name}</div><div class="card-meta">${[l.age?l.age+' yrs':'',l.loc,l.rel].filter(Boolean).join(' • ')}</div><div class="card-grid">${l.dept?`<div class="cg-item">Dept: <b>${l.dept}</b></div>`:''} ${l.lev?`<div class="cg-item">Level: <b>${l.lev}</b></div>`:''} ${l.uni?`<div class="cg-item" style="grid-column:1/-1">Uni: <b>${l.uni}</b></div>`:''} ${l.occ?`<div class="cg-item">Occ: <b>${l.occ}</b></div>`:''} ${l.state?`<div class="cg-item">Origin: <b>${l.state}</b></div>`:''} ${l.comp?`<div class="cg-item">Complexion: <b>${l.comp}</b></div>`:''} ${l.geno?`<div class="cg-item">Genotype: <b>${l.geno}</b></div>`:''} ${l.stat?`<div class="cg-item">Status: <b>${l.stat}</b></div>`:''} ${l.gen?`<div class="cg-item">Gender: <b>${l.gen}</b></div>`:''}</div>${l.want?`<div class="card-about">💝 Wants: ${l.want}</div>`:''} ${l.about&&!l.want?`<div class="card-about">${l.about}</div>`:''} ${l.req?`<div class="card-about">🔍 ${l.req}</div>`:''}<a href="${wa(msg)}" target="_blank" class="${bc}">💬 Connect Via WhatsApp</a></div></div>`;
+}
+
+// ── ADMIN LISTS ──
+function ralAll(){
+  ral('al',D.ladies,l=>`${l.name}${l.age?' — '+l.age+' yrs':''}${l.loc?' • '+l.loc:''}`,()=>{rL();updS();});
+  ral('alu',D.linkups,l=>`${l.name}${l.gen?' — '+l.gen:''}${l.age?' • '+l.age:''}`,()=>{rLU();updS();});
+  ral('ab',D.books,b=>`${b.title}${b.price?' — ₦'+b.price:''}`,rB);
+  ral('at',D.testis,t=>`${t.name} — ${'★'.repeat(t.stars||5)}`,rT);
+  ral('aa',D.anns,a=>`${a.icon} ${a.title}`,rA);
+  ral('av',D.vips,vp=>`${vp.icon} ${vp.name} — ${vp.price}`,rV);
+}
+const keyMap={al:'ladies',alu:'linkups',ab:'books',at:'testis',aa:'anns',av:'vips'};
+const rfnMap={al:()=>{rL();updS();},alu:()=>{rLU();updS();},ab:rB,at:rT,aa:rA,av:rV};
+function ral(px,arr,lFn,onDel){
+  const cnt=g(`${px}-cnt`),list=g(`${px}-list`);
+  if(cnt)cnt.textContent=arr.length;
+  if(!list)return;
+  list.innerHTML=arr.length?arr.map(item=>`<div class="aitem"><div class="aitem-info"><div class="aitem-name">${lFn(item)}</div></div><button class="adel" onclick="del('${px}',${item.id})">Delete</button></div>`).join(''):`<p style="color:var(--gr);font-size:.78rem;padding:8px 0">Nothing yet.</p>`;
+}
+function del(px,id){const k=keyMap[px];D[k]=D[k].filter(x=>x.id!==id);save();ralAll();rfnMap[px]&&rfnMap[px]();}
+
+// ── SUBMIT FORM ──
+function submitForm(){
+  const name=v('sf-name'),phone=v('sf-phone');
+  if(!name){toast('❌ Enter your name');return;}if(!phone){toast('❌ Enter your WhatsApp number');return;}
+  const fields=[['Name',name],['Age',v('sf-age')],['Gender',v('sf-gen')],['Department',v('sf-dept')],['Level',v('sf-lev')],['University',v('sf-uni')],['Occupation',v('sf-occ')],['Religion',v('sf-rel')],['State of Origin',v('sf-state')],['Current Location',v('sf-loc')],['Status',v('sf-stat')],['Complexion',v('sf-comp')],['Genotype',v('sf-geno')],['Type of Partner Wanted',v('sf-want')],['WhatsApp Number',phone]];
+  let msg='♦️ *NEW MATCH REQUEST — MEET YOUR MATCH WITH STUNIE* ♦️\n\n';
+  fields.forEach(([k,val])=>{if(val)msg+=`♦️ *${k}:* ${val}\n`;});
+  msg+='\n_Sent via Meet Your Match With Stunie platform_';
+  window.open(wa(msg),'_blank');
+}
+
+// ── REFERRAL / WA GROUP ──
+function cpRef(){const url=window.location.href.split('?')[0];navigator.clipboard.writeText(url).then(()=>toast('✅ Link copied!')).catch(()=>{});}
+function shrWA(){const url=window.location.href.split('?')[0];const msg=`💘 *MEET YOUR MATCH WITH STUNIE*\n\nAre you single and ready to find your perfect match? 💚\n\nBrowse real verified profiles and let Stunie personally connect you!\n\n🔗 ${url}\n\n📲 Contact Stunie: +234 915 276 2564`;window.open(`https://wa.me/?text=${encodeURIComponent(msg)}`,'_blank');}
+function copyWAG(){if(!D.wagL){toast('❌ Group link not set yet');return;}navigator.clipboard.writeText(D.wagL).then(()=>toast('✅ Copied!')).catch(()=>{});}
+
+// ── STATS ──
+function updS(){const t=D.ladies.length+D.linkups.length;g('hs-p').textContent=t;}
+function updAS(){g('st-l').textContent=D.ladies.length;g('st-lu').textContent=D.linkups.length;g('st-b').textContent=D.books.length;}
+
+// ── SEARCH CLEAR ──
+function clrS(p){
+  if(p==='sl'){g('sl-q').value='';g('sl-rel').selectedIndex=0;g('sl-comp').selectedIndex=0;rL();}
+  else{g('lu-q').value='';g('lu-gf').selectedIndex=0;g('lu-rf').selectedIndex=0;rLU();}
+}
+
+// ── HELPERS ──
+function g(id){return document.getElementById(id);}
+function v(id){const e=g(id);return e?e.value.trim():'';}
+function ok(id){const e=g(id);if(!e)return;e.classList.add('on');setTimeout(()=>e.classList.remove('on'),3000);}
+function clrF(ins,sels){ins.forEach(i=>{const e=g(i);if(e)e.value='';});sels.forEach(i=>{const e=g(i);if(e)e.selectedIndex=0;});}
+function rprev(id){const e=g(id);if(e){e.style.display='none';e.src='';}}
+function emS(icon,msg,link,btn){return`<div class="empty-grid"><div class="ei">${icon}</div><p>${msg}</p>${link?`<a href="${link}" target="_blank" class="btn btn-red">${btn}</a>`:''}</div>`;}
+
+// ── SCROLL ANIMATION ──
+const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('vis');});},{threshold:0.08});
+document.querySelectorAll('.fia').forEach(el=>obs.observe(el));
+
+// ── INIT ──
+load();rL();rLU();rB();rT();rA();rV();rWAG();
+g('ref-url').textContent=window.location.href.split('?')[0];
+updS();
+</script>
+</body>
+</html>
